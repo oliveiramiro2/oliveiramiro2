@@ -152,7 +152,27 @@ A small game development project exploring system architecture and gameplay inte
 
 ---
 
-## 🎯
+##🎯 Currently Focused On
+
+Improving my C# and software engineering fundamentals.
+
+Expanding my knowledge of Unity architecture and game systems.
+
+Building backend applications with ASP.NET Core.
+
+Exploring clean architecture, testing, and maintainable code.
+
+Developing practical projects that demonstrate real implementation skills.
+
+<p align="center">
+  <b>Building. Learning. Improving.</b>
+  <br/>
+  Always looking for new challenges and opportunities to grow as a developer.
+</p>
+
+<p align="center">
+  <i>Thanks for visiting my profile!</i>
+</p>
 
 # Links
 >Linkedin
