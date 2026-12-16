@@ -152,7 +152,7 @@ A small game development project exploring system architecture and gameplay inte
 
 ---
 
-##🎯 Currently Focused On
+## 🎯 Currently Focused On
 
 Improving my C# and software engineering fundamentals.
 
